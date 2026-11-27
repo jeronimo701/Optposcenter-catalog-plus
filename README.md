@@ -1,3 +1,5 @@
+![Optposcenter-catalog-plus — обложка проекта](docs/banner.svg)
+
 # optPOScenter — быстрый каталог оборудования и ЗИП
 
 **Tampermonkey · 0.2.8 · Jeronimo701**
